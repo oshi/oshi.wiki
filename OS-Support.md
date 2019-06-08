@@ -4,7 +4,7 @@ This document is a placeholder demonstrate outputs from OSHI's SystemInfoTest cl
 
 ### Hardware configuration
 
- - Virtual box, 8GB ram, 1 cpu core, ~25GB drive, 1 nic. AMD physical hardware
+ - Virtual box, 8192MB ram, 1 cpu core, 24.7GB drive, 1 nic. AMD physical hardware
 
 ### uname -a output
 
